@@ -1,0 +1,54 @@
+🕷️ What Are Crawlers and How Do They Work?
+1. Content Discovery Methods
+
+Direct Discovery: Crawlers visit a URL and return information about the content to the search engine.
+Link Traversal: Crawlers follow URLs found on previously crawled pages, similar to how a virus spreads.
+
+2. Indexing Process
+
+When a crawler finds a domain (e.g., mywebsite.com), it:
+
+Scrapes keywords and other data.
+Stores this info in a dictionary.
+Sends it to the search engine (e.g., Google).
+
+
+
+3. Search Engine Behavior
+
+If a user searches for a keyword (e.g., “Apple”), the search engine shows domains that contain that keyword.
+Only crawled domains are considered in search results.
+
+4. Crawling External Links
+
+If mywebsite.com links to anotherwebsite.com, the crawler will also crawl that second domain.
+Keywords from both domains are added to the search engine’s index.
+
+5. Example Keyword Mapping
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+DomainKeywordsmywebsite.comApple, Banana, Pearanotherwebsite.comTomatoes, Strawberries, Pineapples
+6. Search Result Logic
+
+A search for “Pears” shows mywebsite.com.
+A search for “Strawberries” shows anotherwebsite.com.
+
+7. Hierarchy of Results
+
+When multiple domains contain the same keyword (e.g., “Tomatoes”), the search engine must decide which to show first.
+The method for determining this hierarchy is not explained in the text but is hinted to be complex and not based on simple logic.
